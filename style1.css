@@ -1,0 +1,110 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Trebuchet MS', sans-serif;
+}
+
+body{
+    height: 100vh;
+}
+
+.background{
+    height: 100vh;
+    background: url("bg.jpg") center/cover no-repeat;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Login card */
+.login-box{
+    background: #2c2c2c;
+    width: 420px;
+    padding: 30px;
+    border-radius: 6px;
+    text-align: center;
+    box-shadow: 0 25px 60px rgba(0,0,0,0.6);
+}
+
+/* Minecraft logo text */
+.logo{
+    font-size: 42px;
+    font-weight: 900;
+    color: #e5e5e5;
+    letter-spacing: 2px;
+    margin-bottom: 25px;
+    text-shadow: 3px 3px 0 #000;
+}
+
+/* Buttons */
+.btn{
+    width: 100%;
+    padding: 16px;
+    margin-bottom: 15px;
+    font-size: 16px;
+    font-weight: bold;
+    border: 2px solid #000;
+    cursor: pointer;
+    color: #fff;
+    text-shadow: 1px 1px 0 #000;
+}
+
+/* Microsoft button */
+.microsoft{
+    background: linear-gradient(#3bd16f, #1fa456);
+}
+
+.microsoft:hover{
+    background: linear-gradient(#45e37a, #24b45f);
+}
+
+/* Mojang button */
+.mojang{
+    background: linear-gradient(#3bd16f, #1fa456);
+}
+
+/* Links */
+.create-account{
+    display: block;
+    margin: 15px 0;
+    color: #fff;
+    font-size: 14px;
+    text-decoration: underline;
+}
+
+.back{
+    margin-top: 15px;
+    color: #bbb;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+/* Footer text */
+.footer{
+    margin-top: 25px;
+    max-width: 700px;
+    text-align: center;
+    font-size: 13px;
+    color: #ddd;
+    background: rgba(0,0,0,0.6);
+    padding: 12px 18px;
+    border-radius: 4px;
+}
+
+.footer a{
+    color: #fff;
+    text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 480px){
+    .login-box{
+        width: 90%;
+    }
+
+    .logo{
+        font-size: 34px;
+    }
+}
